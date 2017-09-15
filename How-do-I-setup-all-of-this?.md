@@ -15,6 +15,7 @@
 * Compile project in MS VS 17
 * Do "Basic method" step #4-8
 
+# Some more info
 Sql database files here: https://github.com/BioAleks/s4lnetsphere/tree/master/sql
 
 Or you can create them when compile project in MS VS 17.
