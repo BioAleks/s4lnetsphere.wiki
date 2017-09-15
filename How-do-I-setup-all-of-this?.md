@@ -9,11 +9,11 @@
 * Repeat step #4
 
 # Another way
-Do "Basic method" steps #1, #2
-Download "git clone https://github.com/wtfblub/NetspherePirates" and unpack somewhere you want
-Install MS Visual Studio 2017 (update 15.3)
-Compile project in MS VS 17
-Do "Basic method" step #4-8
+* Do "Basic method" steps #1, #2
+* Download "git clone https://github.com/wtfblub/NetspherePirates" and unpack somewhere you want
+* Install MS Visual Studio 2017 (update 15.3)
+* Compile project in MS VS 17
+* Do "Basic method" step #4-8
 
 Sql database files here: https://github.com/BioAleks/s4lnetsphere/tree/master/sql
 
