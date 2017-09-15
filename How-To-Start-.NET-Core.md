@@ -1,7 +1,9 @@
 Use windows console.
 Code for start:
+
 `Auth server: `
 `dotnet exec path/to/Auth.dll `
+
 `Game server: 
 dotnet exec path/to/Game.dll`
 
