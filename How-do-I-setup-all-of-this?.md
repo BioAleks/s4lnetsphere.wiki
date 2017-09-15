@@ -22,3 +22,5 @@ Or you can create them when compile project in MS VS 17.
 You can edit auth.hjson if use Notepad++ for example.
 
 Start game: start.bat file in folder.
+
+First time database automatically filled by server.
